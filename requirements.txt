@@ -1,0 +1,4 @@
+Flask==3.0.0
+akshare==1.14.29
+pandas==2.1.4
+lxml==5.1.0
